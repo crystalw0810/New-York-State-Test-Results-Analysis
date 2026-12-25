@@ -68,6 +68,6 @@ python3 preview.py
 
 ## Credits and scope
 
-The original collaborative class presentation was prepared by **Yingxuan Wang and Shiyao Wei** for a simulated education reporting assignment. The original work compared participation, proficiency and student groups. This retrospective, AI-assisted reconstruction adds Python extraction, pooled comparisons, suppression checks, sensitivity analysis and an interactive report. It makes no claim of employment by NYC Public Schools or individual authorship of the group project.
+During her internship at Tiz EdTech, **Yingxuan Wang** worked with **Shiyao Wei** on a simulated education reporting assignment. The original work compared participation, proficiency and student groups. This retrospective, AI-assisted reconstruction adds Python extraction, pooled comparisons, suppression checks, sensitivity analysis and an interactive report. It makes no claim of employment by NYC Public Schools or individual authorship of the group project.
 
 Only the analysis-specific aggregate counts are included. The original archive, slides and unrelated datasets are excluded. No individual student records are used.

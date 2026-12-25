@@ -1,0 +1,13 @@
+name: Check study
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: python3 -m unittest discover -s tests
+      - run: node tests/report.cjs
+      - run: git diff --exit-code -- results/summary.csv docs/index.html
